@@ -182,3 +182,5 @@ Expected GPU use: A ≈ 19–20 h, B ≈ 18–19 h (both < 30 h after the reset)
 2. Decide whether to delete the debug repos/kernels (qwen05b-sft-debug, qwen05b-cpt-debug, smoke-test kernels).
 3. Push the repo to GitHub, and make qwen05b-cpt-main and qwen05b-cpt-sft public when the instructor allows.
 4. Rehearse the demo prompts (demo/app.py examples).
+
+- **2026-12-27**: debug artifacts deleted with user approval (HF `qwen05b-sft-debug`, Kaggle `urdu-qwen-n5-sft-debug`). Code pushed to GitHub as `bakhat123/urdu-qwen-bilingual` (branch main). The scraped article text is excluded by .gitignore.
