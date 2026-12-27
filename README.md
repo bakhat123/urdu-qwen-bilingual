@@ -8,7 +8,7 @@ We adapt `Qwen/Qwen2.5-0.5B` into a bilingual Urdu–English assistant in two st
 
 The method is full-parameter fine-tuning (no LoRA) in fp16 AMP with fp32 master weights on Kaggle T4 x2 (DDP).
 
-The project answers two research questions:
+The project answers to the following two research questions:
 - **Q1:** how much English replay is needed? Ablations u50 / u70 / u90 at a fixed 30M-token budget.
 - **Q2:** does CPT before SFT help, compared with SFT directly on the base model?
 
