@@ -1,0 +1,17 @@
+{
+  "id": "bakhatnasar/urdu-qwen-n2-mix-tokenize",
+  "title": "urdu-qwen-n2-mix-tokenize",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "bakhatnasar/hf-token-private"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

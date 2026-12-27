@@ -1,0 +1,122 @@
+[
+ {
+  "item": 0,
+  "model": "Qwen/Qwen2.5-0.5B",
+  "id": "sum_en_10",
+  "judge": 8.5
+ },
+ {
+  "item": 1,
+  "model": "bakhat125/qwen05b-cpt-sft",
+  "id": "sum_en_01",
+  "judge": 10.0
+ },
+ {
+  "item": 2,
+  "model": "bakhat125/qwen05b-sft-direct",
+  "id": "qa_ur_03",
+  "judge": 2.5
+ },
+ {
+  "item": 3,
+  "model": "Qwen/Qwen2.5-0.5B",
+  "id": "tr_en2ur_03",
+  "judge": 1.0
+ },
+ {
+  "item": 4,
+  "model": "bakhat125/qwen05b-cpt-sft",
+  "id": "qa_ur_05",
+  "judge": 4.5
+ },
+ {
+  "item": 5,
+  "model": "bakhat125/qwen05b-cpt-sft",
+  "id": "tr_en2ur_04",
+  "judge": 3.75
+ },
+ {
+  "item": 6,
+  "model": "bakhat125/qwen05b-sft-direct",
+  "id": "qa_ur_05",
+  "judge": 2.75
+ },
+ {
+  "item": 7,
+  "model": "bakhat125/qwen05b-cpt-sft",
+  "id": "tr_ur2en_06",
+  "judge": 2.5
+ },
+ {
+  "item": 8,
+  "model": "Qwen/Qwen2.5-0.5B",
+  "id": "qa_en_08",
+  "judge": 2.0
+ },
+ {
+  "item": 9,
+  "model": "Qwen/Qwen2.5-0.5B",
+  "id": "tr_ur2en_03",
+  "judge": 1.0
+ },
+ {
+  "item": 10,
+  "model": "bakhat125/qwen05b-sft-direct",
+  "id": "sum_ur_04",
+  "judge": 6.0
+ },
+ {
+  "item": 11,
+  "model": "bakhat125/qwen05b-sft-direct",
+  "id": "sum_ur_03",
+  "judge": 8.25
+ },
+ {
+  "item": 12,
+  "model": "bakhat125/qwen05b-cpt-sft",
+  "id": "tr_en2ur_08",
+  "judge": 9.75
+ },
+ {
+  "item": 13,
+  "model": "bakhat125/qwen05b-sft-direct",
+  "id": "tr_en2ur_04",
+  "judge": 3.75
+ },
+ {
+  "item": 14,
+  "model": "bakhat125/qwen05b-sft-direct",
+  "id": "qa_ur_07",
+  "judge": 2.75
+ },
+ {
+  "item": 15,
+  "model": "Qwen/Qwen2.5-0.5B",
+  "id": "sum_en_07",
+  "judge": 3.75
+ },
+ {
+  "item": 16,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "id": "tr_ur2en_10",
+  "judge": 3.25
+ },
+ {
+  "item": 17,
+  "model": "Qwen/Qwen2.5-0.5B",
+  "id": "tr_en2ur_04",
+  "judge": 1.0
+ },
+ {
+  "item": 18,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "id": "qa_ur_06",
+  "judge": 2.0
+ },
+ {
+  "item": 19,
+  "model": "bakhat125/qwen05b-sft-direct",
+  "id": "qa_ur_10",
+  "judge": 4.5
+ }
+]

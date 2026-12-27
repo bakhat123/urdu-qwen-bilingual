@@ -1,0 +1,26 @@
+{
+  "qwen05b-cpt-u70": {
+    "hellaswag": 48.0,
+    "arc_easy": 60.5,
+    "arc_challenge": 31.8,
+    "piqa": 69.6,
+    "winogrande": 57.4,
+    "belebele_urd_Arab": 25.0
+  },
+  "qwen05b-cpt-u50": {
+    "hellaswag": 50.5,
+    "arc_easy": 62.4,
+    "arc_challenge": 31.6,
+    "piqa": 70.1,
+    "winogrande": 57.3,
+    "belebele_urd_Arab": 25.78
+  },
+  "qwen05b-cpt-u90": {
+    "hellaswag": 47.4,
+    "arc_easy": 60.1,
+    "arc_challenge": 31.5,
+    "piqa": 68.8,
+    "winogrande": 57.5,
+    "belebele_urd_Arab": 24.0
+  }
+}

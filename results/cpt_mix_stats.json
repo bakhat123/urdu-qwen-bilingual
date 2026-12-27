@@ -1,0 +1,39 @@
+{
+  "urdu_train_tokens": 1252255091,
+  "english_pool_tokens": 152835608,
+  "u50": {
+    "urdu_tokens": 16003153,
+    "english_tokens": 16000559,
+    "urdu_share": 0.5,
+    "blocks": 31246,
+    "tokens": 31995904
+  },
+  "u70": {
+    "urdu_tokens": 22406135,
+    "english_tokens": 9600183,
+    "urdu_share": 0.7001,
+    "blocks": 31249,
+    "tokens": 31998976
+  },
+  "u90": {
+    "urdu_tokens": 28800257,
+    "english_tokens": 3200154,
+    "urdu_share": 0.9,
+    "blocks": 31244,
+    "tokens": 31993856
+  },
+  "u100": {
+    "urdu_tokens": 32004220,
+    "english_tokens": 0,
+    "urdu_share": 1.0,
+    "blocks": 31248,
+    "tokens": 31997952
+  },
+  "main": {
+    "urdu_tokens": 120002411,
+    "english_tokens": 40004970,
+    "urdu_share": 0.75,
+    "blocks": 156227,
+    "tokens": 159976448
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "models": {
+    "Qwen2.5-0.5B-Instruct": {
+      "lang_consistency": 0.8,
+      "chrf_en2ur": 8.149579067558852,
+      "bleu_en2ur": 1.4536077325695063,
+      "chrf_ur2en": 21.546394829446065,
+      "bleu_ur2en": 1.8870195104256626,
+      "judge_correctness": 3.65,
+      "judge_helpfulness": 3.566666666666667,
+      "judge_fluency": 5.433333333333334,
+      "judge_language_consistency": 6.366666666666666,
+      "judge_mean": 4.754166666666666,
+      "judge_std": 3.5182534926990248,
+      "judge_ci": [
+        3.8625,
+        5.700208333333332
+      ],
+      "judge_ur": 3.1333333333333333,
+      "judge_ur_ci": [
+        2.3333333333333335,
+        4.058333333333334
+      ],
+      "judge_en": 6.375,
+      "judge_en_ci": [
+        4.9660416666666665,
+        7.625
+      ],
+      "judge_qa_ur": 2.225,
+      "judge_qa_ur_std": 0.675,
+      "judge_qa_en": 8.25,
+      "judge_qa_en_std": 2.1065374432940898,
+      "judge_qa": 5.2375,
+      "judge_summarization_ur": 1.375,
+      "judge_summarization_ur_std": 0.6637959023675877,
+      "judge_summarization_en": 9.4,
+      "judge_summarization_en_std": 0.39051248379533277,
+      "judge_summarization": 5.3875,
+      "judge_translation_ur": 5.8,
+      "judge_translation_ur_std": 2.221485989152306,
+      "judge_translation_en": 1.475,
+      "judge_translation_en_std": 0.6169481339626532,
+      "judge_translation": 3.6375,
+      "urdu_ppl": 12.915,
+      "urdu_bpb": 1.3675,
+      "english_ppl": 13.837,
+      "english_bpb": 0.8086,
+      "hellaswag": 51.0,
+      "arc_easy": 59.7,
+      "arc_challenge": 33.6,
+      "piqa": 70.6,
+      "winogrande": 56.6,
+      "belebele_urd_Arab": 28.56
+    },
+    "Qwen2.5-0.5B": {
+      "lang_consistency": 0.7333333333333333,
+      "chrf_en2ur": 3.302124231152622,
+      "bleu_en2ur": 0.10814394554551786,
+      "chrf_ur2en": 2.216713664956699,
+      "bleu_ur2en": 0.06604926601059222,
+      "judge_correctness": 2.9,
+      "judge_helpfulness": 2.7666666666666666,
+      "judge_fluency": 3.5166666666666666,
+      "judge_language_consistency": 4.9,
+      "judge_mean": 3.5208333333333335,
+      "judge_std": 3.2201486982574092,
+      "judge_ci": [
+        2.75,
+        4.408333333333333
+      ],
+      "judge_ur": 1.8,
+      "judge_ur_ci": [
+        1.3666666666666667,
+        2.3666666666666667
+      ],
+      "judge_en": 5.241666666666666,
+      "judge_en_ci": [
+        4.041666666666667,
+        6.483541666666666
+      ],
+      "judge_qa_ur": 1.5,
+      "judge_qa_ur_std": 0.5,
+      "judge_qa_en": 6.4,
+      "judge_qa_en_std": 3.104834939252005,
+      "judge_qa": 3.95,
+      "judge_summarization_ur": 2.75,
+      "judge_summarization_ur_std": 2.003122562401013,
+      "judge_summarization_en": 8.125,
+      "judge_summarization_en_std": 1.6630168369562588,
+      "judge_summarization": 5.4375,
+      "judge_translation_ur": 1.15,
+      "judge_translation_ur_std": 0.32015621187164245,
+      "judge_translation_en": 1.2,
+      "judge_translation_en_std": 0.5220153254455275,
+      "judge_translation": 1.175,
+      "urdu_ppl": 12.144,
+      "urdu_bpb": 1.3346,
+      "english_ppl": 13.157,
+      "english_bpb": 0.7931,
+      "hellaswag": 49.4,
+      "arc_easy": 59.4,
+      "arc_challenge": 32.2,
+      "piqa": 70.6,
+      "winogrande": 57.3,
+      "belebele_urd_Arab": 23.67
+    },
+    "qwen05b-cpt-sft": {
+      "lang_consistency": 0.9666666666666667,
+      "chrf_en2ur": 29.185891695315053,
+      "bleu_en2ur": 13.273491167307759,
+      "chrf_ur2en": 50.04422175642852,
+      "bleu_ur2en": 33.21027255765159,
+      "judge_correctness": 4.316666666666666,
+      "judge_helpfulness": 4.4,
+      "judge_fluency": 7.566666666666666,
+      "judge_language_consistency": 9.566666666666666,
+      "judge_mean": 6.4625,
+      "judge_std": 2.3777725045372473,
+      "judge_ci": [
+        5.870833333333334,
+        7.0625
+      ],
+      "judge_ur": 5.658333333333333,
+      "judge_ur_ci": [
+        4.983333333333333,
+        6.358333333333333
+      ],
+      "judge_en": 7.266666666666667,
+      "judge_en_ci": [
+        6.275,
+        8.150208333333332
+      ],
+      "judge_qa_ur": 4.05,
+      "judge_qa_ur_std": 1.0295630140987,
+      "judge_qa_en": 7.325,
+      "judge_qa_en_std": 1.9204491662108631,
+      "judge_qa": 5.6875,
+      "judge_summarization_ur": 5.875,
+      "judge_summarization_ur_std": 0.9168560410446124,
+      "judge_summarization_en": 9.3,
+      "judge_summarization_en_std": 0.4716990566028302,
+      "judge_summarization": 7.5875,
+      "judge_translation_ur": 7.05,
+      "judge_translation_ur_std": 2.167371680169324,
+      "judge_translation_en": 5.175,
+      "judge_translation_en_std": 2.5398080636142564,
+      "judge_translation": 6.1125,
+      "urdu_ppl": 4.05,
+      "urdu_bpb": 0.7476,
+      "english_ppl": 15.695,
+      "english_bpb": 0.8474,
+      "hellaswag": 49.7,
+      "arc_easy": 60.3,
+      "arc_challenge": 32.8,
+      "piqa": 69.6,
+      "winogrande": 55.8,
+      "belebele_urd_Arab": 32.56
+    },
+    "qwen05b-sft-direct": {
+      "lang_consistency": 0.9166666666666666,
+      "chrf_en2ur": 15.759687510134302,
+      "bleu_en2ur": 1.9355547097276284,
+      "chrf_ur2en": 25.705284549300828,
+      "bleu_ur2en": 13.744950367074694,
+      "judge_correctness": 3.7333333333333334,
+      "judge_helpfulness": 3.6166666666666667,
+      "judge_fluency": 5.7,
+      "judge_language_consistency": 8.533333333333333,
+      "judge_mean": 5.395833333333333,
+      "judge_std": 2.9273465184171292,
+      "judge_ci": [
+        4.670729166666667,
+        6.145937499999999
+      ],
+      "judge_ur": 4.216666666666667,
+      "judge_ur_ci": [
+        3.433333333333333,
+        5.091874999999999
+      ],
+      "judge_en": 6.575,
+      "judge_en_ci": [
+        5.4747916666666665,
+        7.633541666666666
+      ],
+      "judge_qa_ur": 3.175,
+      "judge_qa_ur_std": 0.6128825336065632,
+      "judge_qa_en": 7.7,
+      "judge_qa_en_std": 2.0940391591371923,
+      "judge_qa": 5.4375,
+      "judge_summarization_ur": 5.0,
+      "judge_summarization_ur_std": 1.7748239349298849,
+      "judge_summarization_en": 9.15,
+      "judge_summarization_en_std": 0.3,
+      "judge_summarization": 7.075,
+      "judge_translation_ur": 4.475,
+      "judge_translation_ur_std": 3.3042586157866034,
+      "judge_translation_en": 2.875,
+      "judge_translation_en_std": 0.8961724164467461,
+      "judge_translation": 3.675,
+      "urdu_ppl": 7.226,
+      "urdu_bpb": 1.0571,
+      "english_ppl": 15.149,
+      "english_bpb": 0.8365,
+      "hellaswag": 50.1,
+      "arc_easy": 58.7,
+      "arc_challenge": 33.2,
+      "piqa": 70.9,
+      "winogrande": 56.9,
+      "belebele_urd_Arab": 35.0
+    },
+    "qwen05b-cpt-main": {
+      "urdu_ppl": 3.642,
+      "urdu_bpb": 0.6909,
+      "english_ppl": 13.886,
+      "english_bpb": 0.8097,
+      "hellaswag": 48.1,
+      "arc_easy": 62.9,
+      "arc_challenge": 32.2,
+      "piqa": 70.1,
+      "winogrande": 56.5,
+      "belebele_urd_Arab": 28.56
+    },
+    "qwen05b-cpt-u50": {
+      "urdu_ppl": 5.007,
+      "urdu_bpb": 0.8611,
+      "english_ppl": 13.55,
+      "english_bpb": 0.8022,
+      "hellaswag": 50.5,
+      "arc_easy": 62.4,
+      "arc_challenge": 31.6,
+      "piqa": 70.1,
+      "winogrande": 57.3,
+      "belebele_urd_Arab": 25.78
+    },
+    "qwen05b-cpt-u70": {
+      "urdu_ppl": 4.79,
+      "urdu_bpb": 0.8373,
+      "english_ppl": 13.661,
+      "english_bpb": 0.8047,
+      "hellaswag": 48.0,
+      "arc_easy": 60.5,
+      "arc_challenge": 31.8,
+      "piqa": 69.6,
+      "winogrande": 57.4,
+      "belebele_urd_Arab": 25.0
+    },
+    "qwen05b-cpt-u90": {
+      "urdu_ppl": 4.613,
+      "urdu_bpb": 0.8173,
+      "english_ppl": 14.009,
+      "english_bpb": 0.8124,
+      "hellaswag": 47.4,
+      "arc_easy": 60.1,
+      "arc_challenge": 31.5,
+      "piqa": 68.8,
+      "winogrande": 57.5,
+      "belebele_urd_Arab": 24.0
+    }
+  },
+  "pairwise": {
+    "cpt-sft_vs_instruct": {
+      "all": {
+        "model_a": 24,
+        "tie": 22,
+        "model_b": 14
+      },
+      "ur": {
+        "model_a": 15,
+        "tie": 13,
+        "model_b": 2
+      },
+      "en": {
+        "model_a": 9,
+        "tie": 9,
+        "model_b": 12
+      },
+      "model_a": "bakhat125/qwen05b-cpt-sft",
+      "model_b": "Qwen/Qwen2.5-0.5B-Instruct",
+      "wilcoxon_p": 1.712431519268242e-05
+    },
+    "cpt-sft_vs_sft-direct": {
+      "all": {
+        "model_a": 16,
+        "tie": 33,
+        "model_b": 11
+      },
+      "ur": {
+        "model_a": 8,
+        "tie": 19,
+        "model_b": 3
+      },
+      "en": {
+        "model_a": 8,
+        "tie": 14,
+        "model_b": 8
+      },
+      "model_a": "bakhat125/qwen05b-cpt-sft",
+      "model_b": "bakhat125/qwen05b-sft-direct",
+      "wilcoxon_p": 0.00031291957684331746
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "qwen05b-cpt-main": {
+    "hellaswag": 48.1,
+    "arc_easy": 62.9,
+    "arc_challenge": 32.2,
+    "piqa": 70.1,
+    "winogrande": 56.5,
+    "belebele_urd_Arab": 28.56
+  },
+  "qwen05b-cpt-sft": {
+    "hellaswag": 49.7,
+    "arc_easy": 60.3,
+    "arc_challenge": 32.8,
+    "piqa": 69.6,
+    "winogrande": 55.8,
+    "belebele_urd_Arab": 32.56
+  }
+}

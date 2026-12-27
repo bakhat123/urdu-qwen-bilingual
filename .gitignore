@@ -1,0 +1,9 @@
+# scraped article text is not redistributed (see DATA_CARD.md §1); the request log is kept as evidence
+data/scraped_voa_urdu.jsonl
+__pycache__/
+*.pyc
+.venv/
+out/
+report/report.html
+*.token
+.env

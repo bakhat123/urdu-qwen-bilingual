@@ -1,0 +1,19 @@
+{
+  "hf_user": "bakhat125",
+  "kaggle_user": "bakhatnasar",
+  "pip": "transformers trl datasets accelerate peft bitsandbytes liger-kernel hf_transfer regex",
+  "pip_cpu": "transformers datasets hf_transfer regex datasketch huggingface_hub",
+  "fineweb_docs": 600000,
+  "main_tokens": 160000000,
+  "abl_tokens": 32000000,
+  "abl_run_tokens": 30000000,
+  "main_run_tokens": 150000000,
+  "ablations": [
+    "u50",
+    "u70",
+    "u90"
+  ],
+  "lm_eval_tasks": "hellaswag,arc_easy,arc_challenge,piqa,winogrande,belebele_urd_Arab",
+  "lm_eval_limit": 1000,
+  "kaggle_user_b": "khalaa"
+}

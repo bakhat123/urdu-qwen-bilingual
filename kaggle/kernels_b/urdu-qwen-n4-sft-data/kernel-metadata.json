@@ -1,0 +1,17 @@
+{
+  "id": "khalaa/urdu-qwen-n4-sft-data",
+  "title": "urdu-qwen-n4-sft-data",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "khalaa/hf-token-private"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

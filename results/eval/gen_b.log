@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:56,  2.47it/s]Loading weights:  84%|████████▍ | 245/290 [00:00<00:00, 621.37it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 498.70it/s]
+done bakhat125/qwen05b-cpt-sft

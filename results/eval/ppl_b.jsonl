@@ -1,0 +1,2 @@
+{"model": "bakhat125/qwen05b-cpt-main", "urdu_ppl": 3.642, "urdu_bpb": 0.6909, "english_ppl": 13.886, "english_bpb": 0.8097, "minutes": 16.6}
+{"model": "bakhat125/qwen05b-cpt-sft", "urdu_ppl": 4.05, "urdu_bpb": 0.7476, "english_ppl": 15.695, "english_bpb": 0.8474, "minutes": 16.9}

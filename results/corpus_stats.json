@@ -1,0 +1,256 @@
+{
+  "sources": {
+    "wikipedia_ur": {
+      "clean": {
+        "file": "raw/wikipedia_ur.jsonl",
+        "docs_in": 200154,
+        "docs_out": 169443,
+        "non_urdu_lines": 187475,
+        "too_short": 30596,
+        "repetitive": 115,
+        "boiler_lines": 351,
+        "mb_in": 377.1,
+        "mb_out": 357.8
+      },
+      "dedup": {
+        "file": "clean/wikipedia_ur.jsonl",
+        "boilerplate_line_types": 2889,
+        "docs_in": 169443,
+        "kept": 127380,
+        "short_after_boiler": 41648,
+        "near_dup": 392,
+        "exact_dup": 23,
+        "mb_in": 326.4,
+        "mb_out": 314.7
+      }
+    },
+    "fineweb2_ur": {
+      "clean": {
+        "file": "raw/fineweb2_ur.jsonl",
+        "docs_in": 600000,
+        "non_urdu_lines": 248932,
+        "docs_out": 599846,
+        "boiler_lines": 14589,
+        "too_short": 128,
+        "repetitive": 26,
+        "mb_in": 3100.4,
+        "mb_out": 3084.4
+      },
+      "dedup": {
+        "file": "clean/fineweb2_ur.jsonl",
+        "boilerplate_line_types": 702,
+        "docs_in": 599846,
+        "kept": 599452,
+        "short_after_boiler": 78,
+        "near_dup": 256,
+        "exact_dup": 60,
+        "mb_in": 3078.6,
+        "mb_out": 3077.4
+      }
+    },
+    "voa_urdu": {
+      "raw_mb": 58.6,
+      "clean": {
+        "file": "raw/voa_urdu.jsonl",
+        "docs_in": 10715,
+        "docs_out": 10711,
+        "non_urdu_lines": 10236,
+        "repetitive": 4,
+        "mb_in": 58.0,
+        "mb_out": 57.8
+      },
+      "dedup": {
+        "file": "clean/voa_urdu.jsonl",
+        "boilerplate_line_types": 24,
+        "docs_in": 10711,
+        "kept": 9353,
+        "short_after_boiler": 1336,
+        "exact_dup": 4,
+        "near_dup": 18,
+        "mb_in": 56.9,
+        "mb_out": 56.8
+      }
+    }
+  },
+  "cross_source_dedup": {
+    "file": "clean/all.jsonl",
+    "boilerplate_line_types": 71,
+    "docs_in": 736185,
+    "kept": 734522,
+    "short_after_boiler": 4,
+    "near_dup": 1649,
+    "exact_dup": 10,
+    "mb_in": 3448.8,
+    "mb_out": 3436.7
+  },
+  "final": {
+    "wikipedia_ur": {
+      "docs": 127376,
+      "mb": 314.6,
+      "words": 36862064
+    },
+    "voa_urdu": {
+      "docs": 9351,
+      "mb": 56.8,
+      "words": 6854036
+    },
+    "fineweb2_ur": {
+      "docs": 597795,
+      "mb": 3065.2,
+      "words": 368667125
+    }
+  },
+  "total": {
+    "docs": 734522,
+    "mb": 3436.7,
+    "words": 412383225,
+    "unique_urdu_words": 2011732,
+    "est_qwen_tokens_M": 1276.2
+  },
+  "top_words": [
+    [
+      "کے",
+      16144786
+    ],
+    [
+      "کی",
+      11757028
+    ],
+    [
+      "میں",
+      11738376
+    ],
+    [
+      "اور",
+      8752332
+    ],
+    [
+      "سے",
+      8051078
+    ],
+    [
+      "ہے",
+      6556816
+    ],
+    [
+      "کا",
+      6328110
+    ],
+    [
+      "کو",
+      6180556
+    ],
+    [
+      "نے",
+      5386085
+    ],
+    [
+      "اس",
+      5062758
+    ],
+    [
+      "کہ",
+      4941956
+    ],
+    [
+      "پر",
+      4526673
+    ],
+    [
+      "ہے۔",
+      3145535
+    ],
+    [
+      "ایک",
+      2986412
+    ],
+    [
+      "بھی",
+      2908260
+    ],
+    [
+      "ہیں",
+      2851790
+    ],
+    [
+      "یہ",
+      2674759
+    ],
+    [
+      "کر",
+      2434496
+    ],
+    [
+      "نہیں",
+      2314131
+    ],
+    [
+      "ان",
+      2200476
+    ],
+    [
+      "کیا",
+      2153565
+    ],
+    [
+      "وہ",
+      1977193
+    ],
+    [
+      "تو",
+      1904327
+    ],
+    [
+      "ہیں۔",
+      1532486
+    ],
+    [
+      "کرنے",
+      1509508
+    ],
+    [
+      "ہو",
+      1503324
+    ],
+    [
+      "جو",
+      1475755
+    ],
+    [
+      "آپ",
+      1435464
+    ],
+    [
+      "و",
+      1399384
+    ],
+    [
+      "لیے",
+      1302913
+    ]
+  ],
+  "splits": {
+    "validation": 7345,
+    "test": 7345,
+    "train": 719832
+  },
+  "fertility": {
+    "urdu": {
+      "words": 1788817,
+      "bytes": 14887609,
+      "tokens": 5528124,
+      "tokens_per_word": 3.09,
+      "bytes_per_token": 2.693,
+      "chars_per_token": 1.516
+    },
+    "english": {
+      "words": 2341644,
+      "bytes": 14519714,
+      "tokens": 3166699,
+      "tokens_per_word": 1.352,
+      "bytes_per_token": 4.585,
+      "chars_per_token": 4.569
+    }
+  },
+  "elapsed_min": 50.9
+}

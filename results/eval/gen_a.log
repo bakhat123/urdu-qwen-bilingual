@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:08,  2.26it/s]Loading weights:  67%|██████▋   | 195/290 [00:00<00:00, 457.33it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 416.38it/s]
+done Qwen/Qwen2.5-0.5B
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:13,  2.16it/s]Loading weights:  72%|███████▏  | 208/290 [00:00<00:00, 489.89it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 414.37it/s]
+done Qwen/Qwen2.5-0.5B-Instruct
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:29,  1.93it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 473.00it/s]
+done bakhat125/qwen05b-sft-direct

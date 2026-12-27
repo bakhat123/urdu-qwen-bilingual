@@ -1,0 +1,26 @@
+{
+  "Qwen2.5-0.5B-Instruct": {
+    "hellaswag": 51.0,
+    "arc_easy": 59.7,
+    "arc_challenge": 33.6,
+    "piqa": 70.6,
+    "winogrande": 56.6,
+    "belebele_urd_Arab": 28.56
+  },
+  "qwen05b-sft-direct": {
+    "hellaswag": 50.1,
+    "arc_easy": 58.7,
+    "arc_challenge": 33.2,
+    "piqa": 70.9,
+    "winogrande": 56.9,
+    "belebele_urd_Arab": 35.0
+  },
+  "Qwen2.5-0.5B": {
+    "hellaswag": 49.4,
+    "arc_easy": 59.4,
+    "arc_challenge": 32.2,
+    "piqa": 70.6,
+    "winogrande": 57.3,
+    "belebele_urd_Arab": 23.67
+  }
+}

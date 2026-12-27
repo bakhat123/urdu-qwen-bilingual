@@ -1,0 +1,3 @@
+{"model": "Qwen/Qwen2.5-0.5B", "urdu_ppl": 12.144, "urdu_bpb": 1.3346, "english_ppl": 13.157, "english_bpb": 0.7931, "minutes": 16.7}
+{"model": "Qwen/Qwen2.5-0.5B-Instruct", "urdu_ppl": 12.915, "urdu_bpb": 1.3675, "english_ppl": 13.837, "english_bpb": 0.8086, "minutes": 16.4}
+{"model": "bakhat125/qwen05b-sft-direct", "urdu_ppl": 7.226, "urdu_bpb": 1.0571, "english_ppl": 15.149, "english_bpb": 0.8365, "minutes": 16.4}
