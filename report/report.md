@@ -7,9 +7,10 @@ subtitle: "Continual pre-training with English replay, followed by supervised fi
 
 **Muhammad Bakhat Nasar · Aqib Ramzan**
 
+**Code repository:** <https://github.com/bakhat123/urdu-qwen-bilingual> · **Models:** <https://huggingface.co/bakhat125>
+
 *Track A: data, CPT, perplexity, data card. Track B: SFT, evaluation, LLM judge, demo,
-model cards. Compute: free Kaggle 2× T4 notebooks (two accounts). Code, notebooks and results are in the repository;
-models are at `huggingface.co/bakhat125`.*
+model cards. Compute: free Kaggle 2× T4 notebooks (two accounts). Code, notebooks and results are in the repository above.*
 
 ## 1. Introduction
 
