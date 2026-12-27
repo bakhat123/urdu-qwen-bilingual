@@ -5,7 +5,9 @@ subtitle: "Continual pre-training with English replay, followed by supervised fi
 
 # Adapting Qwen2.5-0.5B into a Bilingual Urdu–English Assistant on Free GPUs
 
-*Two-person team project. Track A: data, CPT, perplexity, data card. Track B: SFT, evaluation, LLM judge, demo,
+**Muhammad Bakhat Nasar · Aqib Ramzan**
+
+*Track A: data, CPT, perplexity, data card. Track B: SFT, evaluation, LLM judge, demo,
 model cards. Compute: free Kaggle 2× T4 notebooks (two accounts). Code, notebooks and results are in the repository;
 models are at `huggingface.co/bakhat125`.*
 

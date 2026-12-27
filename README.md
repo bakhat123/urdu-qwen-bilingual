@@ -1,5 +1,7 @@
 # Urdu–English bilingual Qwen2.5-0.5B
 
+**Authors:** Muhammad Bakhat Nasar, Aqib Ramzan
+
 We adapt `Qwen/Qwen2.5-0.5B` into a bilingual Urdu–English assistant in two steps:
 - **Continual pre-training (CPT):** on a 3.4 GB cleaned Urdu corpus, with 25% English replay.
 - **Supervised fine-tuning (SFT):** on 33k bilingual instructions.
