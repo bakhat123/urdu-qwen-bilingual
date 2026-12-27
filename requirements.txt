@@ -23,5 +23,5 @@ scipy==1.18.1
 matplotlib==3.11.2
 google-genai==3.12.0
 kaggle==2.2.6
-# --- demo ---
+# --- for demo ---
 gradio>=6
