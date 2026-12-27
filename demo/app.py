@@ -50,8 +50,10 @@ demo = gr.ChatInterface(
     additional_inputs=[gr.Dropdown(list(MODELS), value=list(MODELS)[0], label="Model"),
                        gr.Slider(0, 1.2, 0.3, label="Temperature"),
                        gr.Slider(64, 512, 256, step=32, label="Max new tokens")],
-    examples=[["پاکستان کے بڑے شہروں کے بارے میں بتائیں۔"], ["Translate into Urdu: Knowledge is power."],
-              ["Summarize the benefits of exercise in three points."], ["میرا phone بار بار hang ہوتا ہے، کیا کروں؟"]])
+    examples=[["آپ کون ہیں؟"], ["Who are you?"],
+              ["درج ذیل جملے کا انگریزی میں ترجمہ کریں: آج موسم بہت خوشگوار ہے۔"],
+              ["Translate into Urdu: Knowledge is power."],
+              ["Summarize the benefits of exercise in three points."], ["What is the capital of France?"]])
 
 if __name__ == "__main__":
     demo.launch(css=CSS)   # Gradio 6: css is a launch() argument; messages format is the default
