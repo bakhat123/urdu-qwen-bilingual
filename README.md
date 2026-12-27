@@ -35,7 +35,7 @@ The project answers two research questions:
   difference is significant (Wilcoxon p = 3×10⁻⁴). In pairwise judging it wins 16, ties 33 and loses 11 against
   SFT-direct, and wins 15–2 against Qwen-Instruct on Urdu prompts.
 
-## Hugging Face repositories (private, user `bakhat125`)
+## Hugging Face repositories (user `bakhat125`; `qwen05b-cpt-main` and `qwen05b-cpt-sft` are public, the rest private)
 
 | Repo | Type | Content |
 |---|---|---|

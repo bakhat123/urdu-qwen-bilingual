@@ -7,7 +7,11 @@ subtitle: "Continual pre-training with English replay, followed by supervised fi
 
 **Muhammad Bakhat Nasar · Aqib Ramzan**
 
-**Code repository:** <https://github.com/bakhat123/urdu-qwen-bilingual> · **Models:** <https://huggingface.co/bakhat125>
+| Deliverable | Link |
+|---|---|
+| Code repository (GitHub) | <https://github.com/bakhat123/urdu-qwen-bilingual> |
+| Model weights (Hugging Face Hub, merged full checkpoints) | <https://huggingface.co/bakhat125/qwen05b-cpt-sft> (final chat model) · <https://huggingface.co/bakhat125/qwen05b-cpt-main> (CPT model) |
+| Live demo (Gradio) | in the repository: `pip install -r requirements.txt && python demo/app.py` → <http://127.0.0.1:7860> (CPU, ~2–3 s per reply) |
 
 *Track A: data, CPT, perplexity, data card. Track B: SFT, evaluation, LLM judge, demo,
 model cards. Compute: free Kaggle 2× T4 notebooks (two accounts). Code, notebooks and results are in the repository above.*
@@ -41,7 +45,7 @@ We answer two controlled questions:
   for Qwen2.5-0.5B-Instruct.
 - It roughly doubles chrF++ over SFT-direct in both translation directions: 29.2 vs 15.8 en→ur, 50.0 vs 25.7 ur→en.
 
-## 2. Data
+## 2. Stage 1: data curation and preprocessing
 
 **CPT corpus (Track A).** We built the corpus from three sources in three genres (Table 1).
 
@@ -107,7 +111,7 @@ vocabulary extension in §7.
 - The QA prompts include reasoning, code-mixed and false-premise questions.
 - Summarization uses passages of 164–196 words.
 
-## 3. Method and compute
+## 3. Stages 2 and 3: continual pre-training and SFT
 
 **Training setup.**
 
@@ -152,7 +156,7 @@ vocabulary extension in §7.
 **Masking check.** We verified SFT label masking on 300 examples: loss falls only on answer tokens and the
 closing `<|im_end|>`.
 
-## 4. Results
+## 4. Stage 4: evaluation
 
 ![CPT held-out loss](figures/cpt_curves.png)
 
@@ -189,6 +193,8 @@ comparable; bpb is tokenizer-independent). lm-eval accuracy is 0-shot, limit 1,0
   translation.
 - **Confidence intervals:** the bootstrap 95 % intervals for the Urdu judge score do not overlap: CPT→SFT
   [4.98, 6.36] vs SFT-direct [3.43, 5.09]. The English intervals do overlap.
+- **Human check of the judge:** two raters blind-scored 20 responses. The judge agrees with them at Spearman
+  0.57–0.58, and the raters agree with each other at Spearman 0.77 (Pearson 0.78); details are in §7.
 
 | Model | Judge UR | Judge EN | QA | Summ. | Transl. | chrF++ en→ur | chrF++ ur→en | Lang. cons. |
 |---|---|---|---|---|---|---|---|---|
@@ -200,7 +206,7 @@ comparable; bpb is tokenizer-independent). lm-eval accuracy is 0-shot, limit 1,0
 *Table 4. Results on the 60 evaluation prompts: judge mean score (1–10), chrF++ against our reference translations
 (sacrebleu), and language consistency (the share of answers in the expected script, Arabic-letter share > 0.5).*
 
-## 5. Ablations
+## 5. Ablations and research questions
 
 ![Q1 trade-off](figures/q1_ppl_vs_share.png)
 
@@ -265,7 +271,7 @@ lower.*
 are small (Belebele has 900 items, ±3 points at 95 %). Open-ended Urdu generation, which is what an assistant is
 used for, clearly favours CPT→SFT. **Chosen setup:** 75/25 CPT for 150 M tokens, then 2 epochs of SFT.
 
-## 6. Failure analysis
+## 6. Qualitative evaluation and failure analysis
 
 These are real outputs of CPT→SFT, the final model. Glosses are in English. `eval/failure_cases.py` flags the
 candidates.
@@ -293,6 +299,13 @@ candidates.
    considered safe". At this size the error comes from the base model, and our SFT data has no safety content to
    correct it.
 
+**English forgetting.** The forgetting is measured, not anecdotal:
+
+- English held-out loss rises from 2.70 to a peak of 2.76 during CPT, then recovers to 2.73 under the 25 % replay
+  (Fig. 1).
+- English PPL ends 5.5 % above the base model after CPT, and 19 % above it after SFT.
+- The u90 ablation, with the least replay, loses the most English: PPL 14.01 and HellaSwag −2.0.
+
 ## 7. Limitations and future work
 
 - **Compute budget:** 150 M CPT tokens is about 12 % of our cleaned Urdu corpus. Urdu loss was still falling at
@@ -306,7 +319,7 @@ candidates.
   - **Human check:** both authors blind-scored 20 randomly sampled responses (1–10, model names hidden;
     `scripts/make_human_check.py`).
   - **Agreement:** the judge's ranking agrees moderately with each rater (Spearman 0.57 and 0.58; Pearson 0.75 with
-    the raters' mean). The two raters agree with each other at Spearman 0.77.
+    the raters' mean). The two raters agree with each other at Spearman 0.77 (Pearson 0.78).
   - **Leniency:** the judge is more lenient than the humans (mean 4.17 vs 3.05 and 1.55). Absolute judge scores are
     therefore optimistic, but the model ranking they produce is broadly consistent with human judgement.
 - **Data:** the SFT data is partly machine-translated, translation pairs fall short of target and code-mixing is
@@ -345,7 +358,7 @@ randomised per prompt with a fixed seed.
 - `qa_en_05` (false premise): "Why did the Titanic sink in 1915?"
 - `tr_en2ur_*`: "Translate into Urdu: …" Each prompt is a single sentence with a reference translation.
 
-**Released models (private until grading).** All are at `huggingface.co/bakhat125/<repo>`, each with a model card:
+**Released models.** `qwen05b-cpt-main` and `qwen05b-cpt-sft` are public; the other four are available on request. All are at `huggingface.co/bakhat125/<repo>`, each with a model card:
 
 - `qwen05b-cpt-main` and `qwen05b-cpt-sft` (the main models);
 - `qwen05b-sft-direct`;
