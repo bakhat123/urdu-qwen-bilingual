@@ -301,8 +301,13 @@ candidates.
   the vocabulary with Urdu merges, initialised from the mean of the sub-word embeddings, would increase the effective
   context and training throughput.
 - **Judge:** a single LLM judge on 60 prompts is noisy. Pairwise order is randomised to reduce position bias, and we
-  report bootstrap CIs and Wilcoxon tests. The blind human check of 20 responses (`scripts/make_human_check.py`)
-  measures how well the judge agrees with people.
+  report bootstrap CIs and Wilcoxon tests.
+  - **Human check:** both authors blind-scored 20 randomly sampled responses (1–10, model names hidden;
+    `scripts/make_human_check.py`).
+  - **Agreement:** the judge's ranking agrees moderately with each rater (Spearman 0.57 and 0.58; Pearson 0.75 with
+    the raters' mean). The two raters agree with each other at Spearman 0.77.
+  - **Leniency:** the judge is more lenient than the humans (mean 4.17 vs 3.05 and 1.55). Absolute judge scores are
+    therefore optimistic, but the model ranking they produce is broadly consistent with human judgement.
 - **Data:** the SFT data is partly machine-translated, translation pairs fall short of target and code-mixing is
   rule-based. There is no Roman-Urdu input and no safety tuning.
 - **Future work:**

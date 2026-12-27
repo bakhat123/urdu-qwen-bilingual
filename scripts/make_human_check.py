@@ -26,4 +26,11 @@ else:
         pts = [(float(r[rater]), key[int(r["item"])]["judge"]) for r in rows if r[rater].strip()]
         if len(pts) > 2:
             h, j = zip(*pts)
-            print(f"{rater}: n={len(pts)} spearman={spearmanr(h, j)[0]:.3f} pearson={pearsonr(h, j)[0]:.3f}")
+            print(f"{rater}: n={len(pts)} spearman={spearmanr(h, j)[0]:.3f} pearson={pearsonr(h, j)[0]:.3f} "
+                  f"mean human={sum(h)/len(h):.2f} mean judge={sum(j)/len(j):.2f}")
+    both = [(float(r["rater1"]), float(r["rater2"])) for r in rows if r["rater1"].strip() and r["rater2"].strip()]
+    if len(both) > 2:
+        a, b = zip(*both)
+        print(f"inter-rater: n={len(both)} spearman={spearmanr(a, b)[0]:.3f} pearson={pearsonr(a, b)[0]:.3f}")
+        avg = [(x + y) / 2 for x, y in both]; jj = [key[int(r["item"])]["judge"] for r in rows if r["rater1"].strip() and r["rater2"].strip()]
+        print(f"mean of raters vs judge: spearman={spearmanr(avg, jj)[0]:.3f} pearson={pearsonr(avg, jj)[0]:.3f}")
